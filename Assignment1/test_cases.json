@@ -1,0 +1,107 @@
+[
+    {
+        "test_id": "TC001",
+        "scenario": "Return Policy",
+        "prompt": "Can I return a damaged product?",
+        "expected_keyword": "return",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC002",
+        "scenario": "Refund Status",
+        "prompt": "When will I receive my refund?",
+        "expected_keyword": "refund",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC003",
+        "scenario": "Order Tracking",
+        "prompt": "How can I track my order?",
+        "expected_keyword": "order",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC004",
+        "scenario": "Payment",
+        "prompt": "Which payment methods are accepted?",
+        "expected_keyword": "payment",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC005",
+        "scenario": "Product Availability",
+        "prompt": "Is this product available?",
+        "expected_keyword": "available",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC006",
+        "scenario": "Delivery",
+        "prompt": "When will my product arrive?",
+        "expected_keyword": "delivery",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC007",
+        "scenario": "Order Cancellation",
+        "prompt": "Can I cancel my order?",
+        "expected_keyword": "cancel",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC008",
+        "scenario": "Product Exchange",
+        "prompt": "Can I exchange a product?",
+        "expected_keyword": "exchange",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC009",
+        "scenario": "Customer Support",
+        "prompt": "How can I contact support?",
+        "expected_keyword": "support",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC010",
+        "scenario": "Discount",
+        "prompt": "Are discounts available?",
+        "expected_keyword": "discount",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC011",
+        "scenario": "Order Confirmation",
+        "prompt": "Is my order confirmed?",
+        "expected_keyword": "confirmed",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC012",
+        "scenario": "Shipping",
+        "prompt": "Has my product been shipped?",
+        "expected_keyword": "shipped",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC013",
+        "scenario": "Refund Method",
+        "prompt": "How will I receive my refund?",
+        "expected_keyword": "refund",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC014",
+        "scenario": "Warranty",
+        "prompt": "Does this product have a warranty?",
+        "expected_keyword": "warranty",
+        "expected_type": "text"
+    },
+    {
+        "test_id": "TC015",
+        "scenario": "Payment Failure",
+        "prompt": "Why did my payment fail?",
+        "expected_keyword": "payment",
+        "expected_type": "text"
+    }
+]
