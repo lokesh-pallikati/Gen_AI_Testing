@@ -1,5 +1,5 @@
 College: Sri Vasavi Engineering College
 Batch: 2023-2027
 Branch: CSE-A
-Name: Ramana Raju
-Roll No: 24A85A0508
+Name: Lokesh Venkata Krishna Prasad
+Roll No: 23A81A0546
